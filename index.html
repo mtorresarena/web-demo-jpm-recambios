@@ -31,8 +31,8 @@
       </nav>
       <a class="header-cta" href="mailto:tienda@jpmrecambios.com">Consultar recambio</a>
       <details class="mobile-menu">
-        <summary aria-label="Abrir menú de navegación"><span aria-hidden="true"></span><span class="menu-label">Menú</span></summary>
-        <nav aria-label="Navegación móvil">
+        <summary role="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav"><span aria-hidden="true"></span><span class="menu-label">Menú</span></summary>
+        <nav id="nav" data-open="false" aria-label="Navegación móvil">
           <a href="#actividad">Actividad</a>
           <a href="#familias">Familias</a>
           <a href="#contacto">Contacto</a>
@@ -65,7 +65,7 @@
     </section>
 
     <section class="activity section" id="actividad" aria-labelledby="activity-title">
-      <div class="wrap">
+      <div class="wrap" id="servicios">
         <div class="section-heading">
           <p class="eyebrow">Nuestra actividad</p>
           <h2 id="activity-title">Recambios y componentes para el día a día profesional.</h2>

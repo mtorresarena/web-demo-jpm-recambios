@@ -1,0 +1,122 @@
+{
+  "ok": true,
+  "marker": "JPM-RECAMBIOS-DEMO-20260726",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "missingAnchors": [],
+      "telephoneLinks": [
+        "tel:+34671900289",
+        "tel:+34671900289",
+        "tel:+34671900289"
+      ],
+      "emailLinks": [
+        "mailto:tienda@jpmrecambios.com",
+        "mailto:tienda@jpmrecambios.com",
+        "mailto:tienda@jpmrecambios.com",
+        "mailto:tienda@jpmrecambios.com",
+        "mailto:tienda@jpmrecambios.com"
+      ],
+      "logo": {
+        "renderedWidth": 122,
+        "renderedHeight": 66.859375,
+        "naturalWidth": 270,
+        "naturalHeight": 148
+      },
+      "hero": {
+        "width": 1440,
+        "height": 791.578125,
+        "background": "rgb(16, 41, 66)",
+        "copyHeight": 791.578125,
+        "cardHeight": 316.953125
+      },
+      "phoneVisible": true,
+      "emailVisible": true
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1024,
+      "missingAnchors": [],
+      "telephoneLinks": [
+        "tel:+34671900289",
+        "tel:+34671900289",
+        "tel:+34671900289"
+      ],
+      "emailLinks": [
+        "mailto:tienda@jpmrecambios.com",
+        "mailto:tienda@jpmrecambios.com",
+        "mailto:tienda@jpmrecambios.com",
+        "mailto:tienda@jpmrecambios.com",
+        "mailto:tienda@jpmrecambios.com"
+      ],
+      "logo": {
+        "renderedWidth": 122,
+        "renderedHeight": 66.859375,
+        "naturalWidth": 270,
+        "naturalHeight": 148
+      },
+      "hero": {
+        "width": 768,
+        "height": 778.28125,
+        "background": "rgb(16, 41, 66)",
+        "copyHeight": 438.328125,
+        "cardHeight": 284.953125
+      },
+      "phoneVisible": true,
+      "emailVisible": true
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "missingAnchors": [],
+      "telephoneLinks": [
+        "tel:+34671900289",
+        "tel:+34671900289",
+        "tel:+34671900289"
+      ],
+      "emailLinks": [
+        "mailto:tienda@jpmrecambios.com",
+        "mailto:tienda@jpmrecambios.com",
+        "mailto:tienda@jpmrecambios.com",
+        "mailto:tienda@jpmrecambios.com",
+        "mailto:tienda@jpmrecambios.com"
+      ],
+      "logo": {
+        "renderedWidth": 95,
+        "renderedHeight": 52.0625,
+        "naturalWidth": 270,
+        "naturalHeight": 148
+      },
+      "hero": {
+        "width": 390,
+        "height": 977.484375,
+        "background": "rgb(16, 41, 66)",
+        "copyHeight": 623.53125,
+        "cardHeight": 298.953125
+      },
+      "phoneVisible": true,
+      "emailVisible": true
+    }
+  ],
+  "assets": {
+    "banner": {
+      "native": "1474x567",
+      "rendered": false,
+      "enlarged": false
+    },
+    "whatsapp": {
+      "native": "356x99",
+      "rendered": false,
+      "enlarged": false
+    },
+    "favicon": {
+      "native": "16x16",
+      "declared": "16x16",
+      "enlarged": false
+    }
+  }
+}
