@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "policy": "Activos first-party recuperados del dominio oficial y aprobados en asset-manifest.json.",
+  "assets": [
+    {
+      "file": "assets/logo.png",
+      "source": "https://jpmrecambios.com/skin/frontend/default/theme493/images/logo.png",
+      "sha256": "758b26263e79c1b74795ef77c58c86ab2caaa9b446c844aefd415c6cdb3f6467",
+      "dimensions": "270x148",
+      "used": true
+    },
+    {
+      "file": "assets/whatsapp-contact.png",
+      "source": "https://jpmrecambios.com/media/wysiwyg/Imagen_Whatsapp_WEB.png",
+      "sha256": "cdcf03304806dc0e0a2879f42193f7cf1ac95dd0d192c494de358c9b1742891b",
+      "dimensions": "356x99",
+      "used": false
+    },
+    {
+      "file": "assets/workshop-banner.jpg",
+      "source": "https://jpmrecambios.com/media/wysiwyg/promociones/fotos/jpm/Anunciotaller.jpg",
+      "sha256": "8a837cc156675005e3c0ad54ffc06c9956f37b8038604168b4d8eb1a526a7d7e",
+      "dimensions": "1474x567",
+      "used": false
+    },
+    {
+      "file": "assets/favicon.ico",
+      "source": "https://jpmrecambios.com/media/favicon/default/favicon_1.ico",
+      "sha256": "e2a16fbeef40c18d442b090c2d8874237d1f82be05f01ea08c06c17dcda2c1b1",
+      "dimensions": "16x16",
+      "used": true
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "snapshot_date": "2026-07-26",
+  "source_manifests": [
+    "/root/campaign/jobs/jpm-recambios/company-manifest.json",
+    "/root/campaign/jobs/jpm-recambios/asset-manifest.json"
+  ],
+  "company": {
+    "legal_name": "JPM Gestión de Recambios, S.L.",
+    "display_name": "JPM Recambios",
+    "location": "Jerez de la Frontera, Cádiz",
+    "business_summary": "Venta y distribución de recambios para camiones, maquinaria de obras públicas, plataformas, autobuses y vehículos comerciales.",
+    "services": [
+      "Recambios para camiones y autobuses",
+      "Recambios para maquinaria de obras públicas y plataformas",
+      "Accesorios y componentes para vehículo industrial",
+      "Atención técnica y consulta de recambios"
+    ],
+    "catalog_families": [
+      "Accesorios",
+      "Asientos",
+      "Bujes y ruedas",
+      "Caja de cambios",
+      "Carrocería",
+      "Dirección y torsión"
+    ]
+  },
+  "contact": {
+    "phone": "+34 671 900 289",
+    "email": "tienda@jpmrecambios.com",
+    "address": "Polígono Industrial El Portal, avenida Cantos Ropero, C 13, Nave 6, 11408 Jerez de la Frontera, Cádiz",
+    "hours": "Lunes a viernes, 09:00–14:00 y 16:00–19:00",
+    "whatsapp": "https://api.whatsapp.com/send?phone=34671900289"
+  },
+  "build_constraints": {
+    "marker": "JPM-RECAMBIOS-DEMO-20260726",
+    "approved_assets_only": true,
+    "no_prices_or_stock": true,
+    "no_unverified_claims": true,
+    "no_video_or_ai_media": true
+  }
+}
